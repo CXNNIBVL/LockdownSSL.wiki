@@ -5,7 +5,7 @@ This is a DataStructure providing ...
 * Templated  with `template<>`
 
 ## Inheritance
-Inherits from [OtherDataStructure](google.com)
+Inherits from [OtherDataStructure](https://google.com)
 
 ## Public Members
 
@@ -82,4 +82,4 @@ private:
 
 ***
 
-Defined in [SecBlock.h](google.com) and [SecBlock.cpp](google.com)
+Defined in [SecBlock.h](https://google.com) and [SecBlock.cpp](https://google.com)
