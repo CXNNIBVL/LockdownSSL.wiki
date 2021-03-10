@@ -1,10 +1,8 @@
-# LockdownSSL DataStructure
+# Description
+This is a DataStructure providing ...
 
 * Namespace `LockdownSSL::`
 * Templated  with `template<>`
-
-## Description
-This is a DataStructure providing ...
 
 ## Inheritance
 Inherits from [OtherDataStructure](google.com)
